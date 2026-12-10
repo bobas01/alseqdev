@@ -17,7 +17,8 @@
     "services": "Servicios",
     "method": "Método",
     "blog": "Blog",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "works": "Proyectos"
   },
   "blog": {
     "title": "Blog",
@@ -48,42 +49,60 @@
   },
   "services": {
     "title": "Servicios",
-    "intro": "Del sitio corporativo al mantenimiento mensual.",
+    "intro": "Del sitio vitrina al alojamiento, pasando por la IA y las herramientas de negocio.",
     "items": [
       {
-        "kicker": "Corporativo",
-        "title": "Sitio corporativo",
+        "kicker": "Vitrina",
+        "title": "Sitios web y vitrinas",
         "points": [
-          "Unas páginas, fáciles de leer en el teléfono",
+          "Unas páginas, fáciles de leer en el móvil",
           "Una forma de recibir mensajes",
-          "El rediseño de un sitio que ya está en línea"
+          "La reforma de un sitio que ya está en línea"
         ]
       },
       {
-        "kicker": "Herramienta",
-        "title": "Aplicación a medida",
+        "kicker": "Web",
+        "title": "Aplicaciones web y herramientas",
         "points": [
           "Área de cliente, panel, reservas o seguimiento",
-          "Ajustada a su forma de trabajar",
-          "El presupuesto parte de la necesidad, no de un número de páginas"
+          "Ajustado a su forma de trabajar",
+          "También usable en el móvil"
         ]
       },
       {
         "kicker": "Producto",
-        "title": "SaaS",
+        "title": "Producto en línea (SaaS)",
         "points": [
           "Cuentas, suscripciones y pago",
           "Una administración para gestionarlo",
-          "Primero una versión utilizable, luego crece"
+          "Primero una versión usable, luego crece"
         ]
       },
       {
-        "kicker": "Mensual",
-        "title": "Mantenimiento",
+        "kicker": "IA",
+        "title": "IA y automatización",
         "points": [
+          "Automatizar tareas repetitivas",
+          "Conectar sus herramientas entre sí",
+          "Asistentes y tratamientos sobre sus documentos"
+        ]
+      },
+      {
+        "kicker": "Infra",
+        "title": "Alojamiento y seguridad",
+        "points": [
+          "Puesta en línea y servidores",
           "Copias de seguridad y actualizaciones",
-          "Correcciones y cambios pequeños",
-          "Un plan mensual, sin un contrato largo"
+          "Supervisión y correcciones"
+        ]
+      },
+      {
+        "kicker": "Recorrido",
+        "title": "Maquetas y recorridos",
+        "points": [
+          "Wireframes y maquetas en Figma",
+          "Validar el recorrido antes de programar",
+          "No es una identidad de marca completa: lo necesario para construir"
         ]
       }
     ]
@@ -284,5 +303,34 @@
       "El sitio describe los servicios. Los precios se dan en un presupuesto, después de una conversación.",
       "Los textos y el logotipo pertenecen a Alexandre Sequeira."
     ]
+  },
+  "works": {
+    "title": "Proyectos",
+    "intro": "Algunos proyectos llevados de punta a punta, o en equipo.",
+    "lead": "Productos, tiendas, plataformas y herramientas open source.",
+    "all": "Ver todos los proyectos",
+    "back": "Volver a los proyectos",
+    "missing": "Este proyecto no está en esta página.",
+    "filtersLabel": "Filtros",
+    "context": "Contexto",
+    "features": "Qué hace",
+    "stack": "Stack",
+    "year": "Año",
+    "statusLabel": "Estado",
+    "demo": "Enlace",
+    "shot": "Captura",
+    "cta": "Hablar de un proyecto similar",
+    "categories": {
+      "all": "Todos",
+      "product": "Producto",
+      "web": "Aplicaciones web",
+      "shop": "Tienda",
+      "tools": "Herramientas"
+    },
+    "status": {
+      "live": "En línea",
+      "offline": "Fuera de línea",
+      "demo": "Demo"
+    }
   }
 }

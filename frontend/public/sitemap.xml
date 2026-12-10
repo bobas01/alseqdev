@@ -132,4 +132,164 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/mentions" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/mentions" />
   </url>
+  <url>
+    <loc>https://alseqdev.cloud/pt-br/realisations</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/fr/realisations</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/en/realisations</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/es/realisations</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/pt-br/realisations/alseqjob</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/alseqjob" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/fr/realisations/alseqjob</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/alseqjob" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/en/realisations/alseqjob</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/alseqjob" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/es/realisations/alseqjob</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/alseqjob" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/alseqjob" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/pt-br/realisations/hemadex</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/hemadex" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/fr/realisations/hemadex</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/hemadex" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/en/realisations/hemadex</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/hemadex" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/es/realisations/hemadex</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/hemadex" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/hemadex" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/pt-br/realisations/ludoplanet</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/ludoplanet" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/fr/realisations/ludoplanet</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/ludoplanet" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/en/realisations/ludoplanet</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/ludoplanet" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/es/realisations/ludoplanet</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/ludoplanet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/ludoplanet" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/pt-br/realisations/toolbox</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/toolbox" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/fr/realisations/toolbox</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/toolbox" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/en/realisations/toolbox</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/toolbox" />
+  </url>
+  <url>
+    <loc>https://alseqdev.cloud/es/realisations/toolbox</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alseqdev.cloud/pt-br/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alseqdev.cloud/fr/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alseqdev.cloud/en/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://alseqdev.cloud/es/realisations/toolbox" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alseqdev.cloud/pt-br/realisations/toolbox" />
+  </url>
 </urlset>

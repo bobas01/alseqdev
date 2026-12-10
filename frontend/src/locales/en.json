@@ -17,7 +17,8 @@
     "services": "Services",
     "method": "Method",
     "blog": "Blog",
-    "contact": "Contact"
+    "contact": "Contact",
+    "works": "Work"
   },
   "blog": {
     "title": "Blog",
@@ -48,11 +49,11 @@
   },
   "services": {
     "title": "Services",
-    "intro": "From a company website to monthly maintenance.",
+    "intro": "From a company website to hosting, including AI and business tools.",
     "items": [
       {
         "kicker": "Website",
-        "title": "Company website",
+        "title": "Websites & showcases",
         "points": [
           "A few pages, easy to read on a phone",
           "A way to receive messages",
@@ -60,30 +61,48 @@
         ]
       },
       {
-        "kicker": "Tool",
-        "title": "Business application",
+        "kicker": "Web",
+        "title": "Web apps & business tools",
         "points": [
           "Client area, dashboard, bookings or tracking",
           "Shaped around how you work",
-          "The quote starts from the need, not from a page count"
+          "Also usable on a phone"
         ]
       },
       {
         "kicker": "Product",
-        "title": "SaaS",
+        "title": "Online product (SaaS)",
         "points": [
           "Accounts, subscriptions and payment",
           "An admin area to run it",
-          "First a version people can use, then it grows"
+          "First a usable version, then it grows"
         ]
       },
       {
-        "kicker": "Monthly",
-        "title": "Maintenance",
+        "kicker": "AI",
+        "title": "AI & automation",
         "points": [
+          "Automate repetitive tasks",
+          "Connect your tools to each other",
+          "Assistants and processing on your documents"
+        ]
+      },
+      {
+        "kicker": "Infra",
+        "title": "Hosting & security",
+        "points": [
+          "Going live and servers",
           "Backups and updates",
-          "Fixes and small changes",
-          "A monthly plan, without a long contract"
+          "Monitoring and fixes"
+        ]
+      },
+      {
+        "kicker": "Flow",
+        "title": "Wireframes & flows",
+        "points": [
+          "Wireframes and mockups in Figma",
+          "Validate the path before coding",
+          "Not a full brand identity: what is needed to build"
         ]
       }
     ]
@@ -284,5 +303,34 @@
       "The site describes the services. Prices are given in a quote, after a conversation.",
       "The texts and the logo belong to Alexandre Sequeira."
     ]
+  },
+  "works": {
+    "title": "Work",
+    "intro": "A few projects led end to end, or in a team.",
+    "lead": "Products, shops, platforms, and open-source tools.",
+    "all": "See all work",
+    "back": "Back to work",
+    "missing": "This project is not on this page.",
+    "filtersLabel": "Filters",
+    "context": "Context",
+    "features": "What it does",
+    "stack": "Stack",
+    "year": "Year",
+    "statusLabel": "Status",
+    "demo": "Link",
+    "shot": "Screenshot",
+    "cta": "Talk about a similar project",
+    "categories": {
+      "all": "All",
+      "product": "Product",
+      "web": "Web apps",
+      "shop": "Shop",
+      "tools": "Tools"
+    },
+    "status": {
+      "live": "Live",
+      "offline": "Offline",
+      "demo": "Demo"
+    }
   }
 }

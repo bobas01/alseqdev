@@ -5,6 +5,7 @@ import HeroSection from "../components/HeroSection.vue";
 import MethodSection from "../components/MethodSection.vue";
 import PresenceSection from "../components/PresenceSection.vue";
 import ServicesSection from "../components/ServicesSection.vue";
+import WorksSection from "../components/WorksSection.vue";
 
 onMounted(() => {
   if (!window.location.hash) {
@@ -18,6 +19,7 @@ onMounted(() => {
     <HeroSection />
     <ServicesSection />
     <MethodSection />
+    <WorksSection />
     <PresenceSection />
     <ContactSection />
   </div>

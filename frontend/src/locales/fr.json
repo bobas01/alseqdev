@@ -17,7 +17,8 @@
     "services": "Services",
     "method": "Méthode",
     "blog": "Blog",
-    "contact": "Contact"
+    "contact": "Contact",
+    "works": "Réalisations"
   },
   "blog": {
     "title": "Blog",
@@ -48,11 +49,11 @@
   },
   "services": {
     "title": "Services",
-    "intro": "Du site vitrine au suivi mensuel.",
+    "intro": "Du site vitrine à l’hébergement, en passant par l’IA et les outils métier.",
     "items": [
       {
         "kicker": "Vitrine",
-        "title": "Site vitrine",
+        "title": "Sites web & vitrines",
         "points": [
           "Quelques pages, lisibles sur téléphone",
           "Un moyen de recevoir des messages",
@@ -60,17 +61,17 @@
         ]
       },
       {
-        "kicker": "Outil",
-        "title": "Application métier",
+        "kicker": "Web",
+        "title": "Applications web & outils métier",
         "points": [
           "Espace client, tableau de bord, réservations ou suivi",
           "Calé sur votre façon de travailler",
-          "Le devis part du besoin, pas d’un nombre de pages"
+          "Aussi utilisable sur téléphone"
         ]
       },
       {
         "kicker": "Produit",
-        "title": "SaaS",
+        "title": "Produit en ligne (SaaS)",
         "points": [
           "Comptes, abonnements et paiement",
           "Une administration pour le gérer",
@@ -78,12 +79,30 @@
         ]
       },
       {
-        "kicker": "Mensuel",
-        "title": "Suivi",
+        "kicker": "IA",
+        "title": "IA & automatisation",
         "points": [
+          "Automatiser les tâches répétitives",
+          "Relier vos outils entre eux",
+          "Assistants et traitements sur vos documents"
+        ]
+      },
+      {
+        "kicker": "Infra",
+        "title": "Hébergement & sécurité",
+        "points": [
+          "Mise en ligne et serveurs",
           "Sauvegardes et mises à jour",
-          "Corrections et petites modifications",
-          "Un forfait mensuel, sans engagement"
+          "Surveillance et corrections"
+        ]
+      },
+      {
+        "kicker": "Parcours",
+        "title": "Maquettes & parcours",
+        "points": [
+          "Wireframes et maquettes dans Figma",
+          "Valider le parcours avant de coder",
+          "Pas une identité de marque complète : le nécessaire pour construire"
         ]
       }
     ]
@@ -284,5 +303,34 @@
       "Le site décrit les services. Les prix sont donnés sur devis, après un échange.",
       "Les textes et le logo appartiennent à Alexandre Sequeira."
     ]
+  },
+  "works": {
+    "title": "Réalisations",
+    "intro": "Quelques projets menés de bout en bout, ou en équipe.",
+    "lead": "Produits, boutiques, plateformes et outils open source.",
+    "all": "Voir toutes les réalisations",
+    "back": "Retour aux réalisations",
+    "missing": "Ce projet n’est pas sur cette page.",
+    "filtersLabel": "Filtres",
+    "context": "Contexte",
+    "features": "Ce que ça fait",
+    "stack": "Stack",
+    "year": "Année",
+    "statusLabel": "État",
+    "demo": "Lien",
+    "shot": "Capture",
+    "cta": "Parler d’un projet similaire",
+    "categories": {
+      "all": "Tous",
+      "product": "Produit",
+      "web": "Applications web",
+      "shop": "Boutique",
+      "tools": "Outils"
+    },
+    "status": {
+      "live": "En ligne",
+      "offline": "Hors ligne",
+      "demo": "Démo"
+    }
   }
 }

@@ -11,6 +11,12 @@
         <a :href="href" @click="navigate">{{ t("nav.method") }}</a>
       </router-link>
       <router-link
+        :to="`/${locale}/realisations`"
+        :aria-current="route.name === 'works' || route.name === 'work' ? 'page' : undefined"
+      >
+        {{ t("nav.works") }}
+      </router-link>
+      <router-link
         :to="`/${locale}/blog`"
         :aria-current="route.name === 'blog' || route.name === 'article' ? 'page' : undefined"
       >
@@ -86,8 +92,11 @@ function onTheme() {
 }
 
 function localeTo(code) {
-  if (route.name === "privacy" || route.name === "notice" || route.name === "blog") {
+  if (route.name === "privacy" || route.name === "notice" || route.name === "blog" || route.name === "works") {
     return { name: route.name, params: { locale: code } };
+  }
+  if (route.name === "work") {
+    return { name: "work", params: { locale: code, id: route.params.id } };
   }
   if (route.name === "article") {
     const slug = blogNav.translations[code];

@@ -51,6 +51,17 @@ export const router = createRouter({
       meta: { page: "blog" },
     },
     {
+      path: `/:locale(${localePattern})/realisations/:id`,
+      name: "work",
+      component: () => import("./views/WorkView.vue"),
+    },
+    {
+      path: `/:locale(${localePattern})/realisations`,
+      name: "works",
+      component: () => import("./views/WorksView.vue"),
+      meta: { page: "works" },
+    },
+    {
       path: `/:locale(${localePattern})`,
       name: "home",
       component: HomeView,
@@ -75,7 +86,7 @@ router.beforeEach((to) => {
   if (typeof locale === "string" && LOCALES.includes(locale)) {
     i18n.global.locale.value = locale;
     document.documentElement.lang = htmlLanguage(locale);
-    if (to.name === "article") {
+    if (to.name === "article" || to.name === "work") {
       document.title = i18n.global.t("metaTitle");
     } else {
       const page = typeof to.meta.page === "string" ? to.meta.page : "";

@@ -17,7 +17,8 @@
     "services": "Serviços",
     "method": "Método",
     "blog": "Blog",
-    "contact": "Contato"
+    "contact": "Contato",
+    "works": "Projetos"
   },
   "blog": {
     "title": "Blog",
@@ -48,11 +49,11 @@
   },
   "services": {
     "title": "Serviços",
-    "intro": "Do site institucional à manutenção mensal.",
+    "intro": "Do site institucional à hospedagem, passando por IA e ferramentas de trabalho.",
     "items": [
       {
-        "kicker": "Institucional",
-        "title": "Site institucional",
+        "kicker": "Vitrine",
+        "title": "Sites e vitrines",
         "points": [
           "Algumas páginas, fáceis de ler no celular",
           "Um jeito de receber mensagens",
@@ -60,17 +61,17 @@
         ]
       },
       {
-        "kicker": "Sistema",
-        "title": "Sistema sob medida",
+        "kicker": "Web",
+        "title": "Aplicações web e ferramentas",
         "points": [
           "Área do cliente, painel, reservas ou controle",
           "Do jeito que você trabalha",
-          "O orçamento parte da necessidade, não do número de páginas"
+          "Também usável no celular"
         ]
       },
       {
         "kicker": "Produto",
-        "title": "SaaS",
+        "title": "Produto online (SaaS)",
         "points": [
           "Contas, assinaturas e pagamento",
           "Uma administração para cuidar do produto",
@@ -78,12 +79,30 @@
         ]
       },
       {
-        "kicker": "Mensal",
-        "title": "Manutenção",
+        "kicker": "IA",
+        "title": "IA e automação",
         "points": [
+          "Automatizar tarefas repetitivas",
+          "Conectar suas ferramentas entre si",
+          "Assistentes e tratamentos sobre seus documentos"
+        ]
+      },
+      {
+        "kicker": "Infra",
+        "title": "Hospedagem e segurança",
+        "points": [
+          "Publicação e servidores",
           "Backups e atualizações",
-          "Correções e pequenas mudanças",
-          "Um plano mensal, sem contrato longo"
+          "Monitoramento e correções"
+        ]
+      },
+      {
+        "kicker": "Fluxo",
+        "title": "Wireframes e percursos",
+        "points": [
+          "Wireframes e mockups no Figma",
+          "Validar o percurso antes de programar",
+          "Não é identidade de marca completa: o necessário para construir"
         ]
       }
     ]
@@ -284,5 +303,34 @@
       "O site descreve os serviços. Os preços são passados em um orçamento, depois de uma conversa.",
       "Os textos e o logotipo pertencem a Alexandre Sequeira."
     ]
+  },
+  "works": {
+    "title": "Projetos",
+    "intro": "Alguns projetos feitos do começo ao fim, ou em equipe.",
+    "lead": "Produtos, lojas, plataformas e ferramentas open source.",
+    "all": "Ver todos os projetos",
+    "back": "Voltar aos projetos",
+    "missing": "Este projeto não está nesta página.",
+    "filtersLabel": "Filtros",
+    "context": "Contexto",
+    "features": "O que faz",
+    "stack": "Stack",
+    "year": "Ano",
+    "statusLabel": "Situação",
+    "demo": "Link",
+    "shot": "Captura",
+    "cta": "Falar de um projeto parecido",
+    "categories": {
+      "all": "Todos",
+      "product": "Produto",
+      "web": "Aplicações web",
+      "shop": "Loja",
+      "tools": "Ferramentas"
+    },
+    "status": {
+      "live": "No ar",
+      "offline": "Fora do ar",
+      "demo": "Demo"
+    }
   }
 }
