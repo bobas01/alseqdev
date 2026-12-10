@@ -25,6 +25,7 @@ import ArticleBody from "../components/ArticleBody.vue";
 import ArticleCover from "../components/ArticleCover.vue";
 import ArticleSources from "../components/ArticleSources.vue";
 import { formatDate } from "../formatDate";
+import { refreshPageSeo } from "../router";
 
 const { t } = useI18n();
 const route = useRoute();
@@ -51,6 +52,7 @@ async function load() {
     article.value = await response.json();
     blogNav.translations = article.value.translations ?? {};
     document.title = `${article.value.title} — ALSEQ DEV`;
+    refreshPageSeo();
   } catch {
     missing.value = true;
   }

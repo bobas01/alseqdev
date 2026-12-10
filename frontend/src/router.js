@@ -1,9 +1,12 @@
 import { createRouter, createWebHistory } from "vue-router";
+import { blogNav } from "./blog";
 import { htmlLanguage, i18n, LOCALES } from "./i18n";
 import { applyStoredTheme } from "./theme";
 import HomeView from "./views/HomeView.vue";
 
 const localePattern = LOCALES.join("|");
+const SITE = "https://alseqdev.cloud";
+const HREFLANG = { "pt-br": "pt-BR", fr: "fr", en: "en", es: "es" };
 
 export const router = createRouter({
   history: createWebHistory(),
@@ -63,6 +66,7 @@ router.beforeEach((to) => {
     document.documentElement.lang = "fr";
     document.title = "Messages — ALSEQ DEV";
     setRobots("noindex, nofollow");
+    clearAlternates();
     return;
   }
 
@@ -83,8 +87,22 @@ router.beforeEach((to) => {
     if (meta) {
       meta.setAttribute("content", i18n.global.t("metaDescription"));
     }
+    setCanonicalAndAlternates(to);
+  } else {
+    clearAlternates();
   }
 });
+
+/** Call again after async data fills locale alternate URLs (blog articles). */
+export function refreshPageSeo() {
+  const to = router.currentRoute.value;
+  if (to.name === "admin") {
+    return;
+  }
+  if (typeof to.params.locale === "string" && LOCALES.includes(to.params.locale)) {
+    setCanonicalAndAlternates(to);
+  }
+}
 
 function setRobots(content) {
   let meta = document.querySelector('meta[name="robots"]');
@@ -98,4 +116,59 @@ function setRobots(content) {
     document.head.appendChild(meta);
   }
   meta.setAttribute("content", content);
+}
+
+/** Prefer the apex host so www and bare domain do not compete. */
+function setCanonicalAndAlternates(to) {
+  const path = to.path.endsWith("/") && to.path.length > 1 ? to.path.slice(0, -1) : to.path;
+  const canonicalHref = `${SITE}${path}`;
+
+  let canonical = document.querySelector('link[rel="canonical"]');
+  if (!canonical) {
+    canonical = document.createElement("link");
+    canonical.setAttribute("rel", "canonical");
+    document.head.appendChild(canonical);
+  }
+  canonical.setAttribute("href", canonicalHref);
+
+  clearHreflang();
+
+  // Article slugs differ by locale; only emit hreflang when translations are known.
+  if (to.name === "article") {
+    const known = LOCALES.filter((code) => blogNav.translations[code]);
+    if (known.length < 2) {
+      return;
+    }
+    for (const code of known) {
+      appendHreflang(HREFLANG[code], `${SITE}/${code}/blog/${blogNav.translations[code]}`);
+    }
+    if (blogNav.translations["pt-br"]) {
+      appendHreflang("x-default", `${SITE}/pt-br/blog/${blogNav.translations["pt-br"]}`);
+    }
+    return;
+  }
+
+  const suffix = path.replace(new RegExp(`^/(${localePattern})`), "") || "";
+  for (const code of LOCALES) {
+    appendHreflang(HREFLANG[code], `${SITE}/${code}${suffix}`);
+  }
+  appendHreflang("x-default", `${SITE}/pt-br${suffix}`);
+}
+
+function appendHreflang(hreflang, href) {
+  const link = document.createElement("link");
+  link.setAttribute("rel", "alternate");
+  link.setAttribute("hreflang", hreflang);
+  link.setAttribute("href", href);
+  link.dataset.hreflang = "1";
+  document.head.appendChild(link);
+}
+
+function clearHreflang() {
+  document.querySelectorAll('link[data-hreflang="1"]').forEach((node) => node.remove());
+}
+
+function clearAlternates() {
+  document.querySelector('link[rel="canonical"]')?.remove();
+  clearHreflang();
 }

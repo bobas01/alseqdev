@@ -26,6 +26,13 @@
 			}
 		}
 
+		# Admin must not be indexed (header survives even if JS is not executed).
+		handle /admin* {
+			header X-Robots-Tag "noindex, nofollow"
+			try_files {path} /index.html
+			file_server
+		}
+
 		handle {
 			try_files {path} /index.html
 			file_server
